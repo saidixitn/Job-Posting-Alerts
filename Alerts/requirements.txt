@@ -1,4 +1,4 @@
 pymongo==4.7.2
 requests==2.32.3
-dnspython==2.6.1
+dnspython==2.9.2
 certifi
